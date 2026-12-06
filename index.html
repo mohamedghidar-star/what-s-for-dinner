@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>What's For Dinner</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container">
+                <div class="nav-left d-flex align-items-center gap-3">
+                    <div class="icon d-flex justify-content-center align-items-center rounded-circle">
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+                    <div>
+                        <h1>What's For Dinner</h1>
+                        <p>Your daily meal inspiration</p>
+                    </div>
+                </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">
+                                <i class="fa-solid fa-bookmark"></i>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">
+                                <i class="fa-solid fa-clock-rotate-left"></i>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">
+                                <i class="fa-solid fa-gear"></i>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link image rounded-circle" aria-disabled="true">
+                                <img src="./assets/images/avatar-1.jpg" class="w-100 rounded-circle" alt="#">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <section id="home">
+        <div class="container py-5 px-4">
+            <div id="content" class="content pb-4 row rounded-4">
+                <div class="left col-lg-5 ">
+                    <div class="image-holder position-relative">
+                        <img src="./assets/images/photo-1467003909585-2f8a72700288.avif" id="image" class="w-100"
+                            alt="#">
+                        <p class="review rounded-pill text-color">
+                            <i class="fa-solid fa-star"></i>
+                            <span id="rate">4.5</span>
+                            <span id="review" class="text-color">(156 reviews)</span>
+                        </p>
+                        <div class="recipe-dstails d-flex justify-content-around text-center py-3 py-md-4 rounded-4">
+                            <div class="prep-time">
+                                <i class="fa-solid fa-clock"></i>
+                                <p>Prep Time</p>
+                                <span id="prep">20 min</span>
+                            </div>
+                            <div class="cookTime">
+                                <i class="fa-solid fa-fire-burner"></i>
+                                <p>Cook Time</p>
+                                <span id="cookTime">35 min</span>
+                            </div>
+                            <div class="servings">
+                                <i class="fa-solid fa-users"></i>
+                                <p>Servings</p>
+                                <span id="serving">2 people</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="right col-lg-7 p-3 p-md-5 overflow-y-scroll">
+                    <div class="title d-flex justify-content-between align-items-center">
+                        <div>
+                            <span class="hint green rounded-pill" id="green">Easy</span>
+                            <span class="hint blue rounded-pill" id="blue">Seafood</span>
+                            <h2 id="name">Honey Garlic Salmon</h2>
+                            <p class="text-color" id="descriprion">Pan-seared salmon with a sweet and savory glaze</p>
+                        </div>
+                        <div class="d-flex">
+                            <i
+                                class="fa-solid fa-bookmark d-flex justify-content-center align-items-center rounded-3 mx-3"></i>
+                            <i
+                                class="fa-solid fa-share-nodes d-flex justify-content-center align-items-center rounded-3"></i>
+                        </div>
+                    </div>
+                    <div class="contnet py-3">
+                        <nav class="nav-underline">
+                            <div class="nav justify-content-evenly" id="nav-tab" role="tablist">
+                                <button class="nav-link active" id="nav-home-tab" data-bs-toggle="tab"
+                                    data-bs-target="#ingredients" type="button" role="tab" aria-controls="nav-home"
+                                    aria-selected="true">
+                                    <i class="fa-solid fa-list-check"></i>
+                                    Ingredients</button>
+                                <button class="nav-link" id="nav-profile-tab" data-bs-toggle="tab"
+                                    data-bs-target="#instructions" type="button" role="tab" aria-controls="nav-profile"
+                                    aria-selected="false">
+                                    <i class="fa-solid fa-book-open"></i>
+                                    Instructions
+                                </button>
+                                <button class="nav-link" id="nav-contact-tab" data-bs-toggle="tab"
+                                    data-bs-target="#nutrition" type="button" role="tab" aria-controls="nav-contact"
+                                    aria-selected="false">
+                                    <i class="fa-solid fa-chart-pie"></i>
+                                    Nutrition
+                                </button>
+                                <button class="nav-link" id="nav-disabled-tab" data-bs-toggle="tab"
+                                    data-bs-target="#chef" type="button" role="tab" aria-controls="nav-disabled"
+                                    aria-selected="false">
+                                    <i class="fa-solid fa-lightbulb"></i>
+                                    Chef's Tips
+                                </button>
+                            </div>
+                        </nav>
+                        <hr>
+                        <div class="tab-content py-3" id="nav-tabContent">
+                            <div class="tab-pane active fade show  p-3 p-md-4 rounded-4 overflow-y-scroll"
+                                id="ingredients" role="tabpanel" aria-labelledby="nav-home-tab" tabindex="0">
+                                <div>
+                                    <p>1</p>
+                                    <p id="ingre1">2 salmon fillets (6oz each)</p>
+                                </div>
+                                <div>
+                                    <p>2</p>
+                                    <p id="ingre2">3 tablespoons honey</p>
+                                </div>
+                                <div>
+                                    <p>3</p>
+                                    <p id="ingre3">2 tablespoons soy sauce</p>
+                                </div>
+                                <div>
+                                    <p>4</p>
+                                    <p id="ingre4">4 cloves garlic, minced</p>
+                                </div>
+                                <div>
+                                    <p>5</p>
+                                    <p id="ingre5">1 tablespoon olive oil</p>
+                                </div>
+                                <div>
+                                    <p>6</p>
+                                    <p id="ingre6">1 teaspoon fresh ginger, grated</p>
+                                </div>
+                                <div>
+                                    <p>7</p>
+                                    <p id="ingre7">Sesame seeds for garnish</p>
+                                </div>
+                                <div>
+                                    <p>8</p>
+                                    <p id="ingre8">Green onions, sliced</p>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade  p-3 overflow-y-scroll" id="instructions" role="tabpanel"
+                                aria-labelledby="nav-profile-tab" tabindex="0">
+                                <div>
+                                    <p>1</p>
+                                    <p id="instruc1">Pat salmon fillets dry with paper towels. Season with salt and
+                                        pepper.
+                                    </p>
+                                </div>
+                                <div>
+                                    <p>2</p>
+                                    <p id="instruc2">In a small bowl, whisk together honey, soy sauce, minced garlic,
+                                        and grated
+                                        ginger.</p>
+                                </div>
+                                <div>
+                                    <p>3</p>
+                                    <p id="instruc3">Heat olive oil in a large skillet over medium-high heat.</p>
+                                </div>
+                                <div>
+                                    <p>4</p>
+                                    <p id="instruc4">Heat olive oil in a large skillet over medium-high heat.</p>
+                                </div>
+                                <div>
+                                    <p>5</p>
+                                    <p id="instruc5">Flip salmon and pour honey garlic sauce over the top. Cook for
+                                        another 4-5
+                                        minutes.</p>
+                                </div>
+                                <div>
+                                    <p>6</p>
+                                    <p id="instruc6">Garnish with sesame seeds and sliced green onions. Serve with
+                                        steamed vegetables
+                                        or rice.</p>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade p-3" id="nutrition" role="tabpanel"
+                                aria-labelledby="nav-contact-tab" tabindex="0">
+                                <div class="row">
+                                    <div class="Calories col-lg-6 p-2">
+                                        <div
+                                            class="inner d-flex justify-content-between align-items-center p-3 rounded-4">
+                                            <div class="d-flex justify-content-center align-items-baseline gap-3">
+                                                <div
+                                                    class="icon d-flex justify-content-center align-items-center rounded-4">
+                                                    <i class="fa-solid fa-fire"></i>
+                                                </div>
+                                                <p>Calories</p>
+                                            </div>
+                                            <span id="calories">520 kcal</span>
+                                        </div>
+                                    </div>
+                                    <div class="Protein col-lg-6 p-2">
+                                        <div
+                                            class="inner d-flex justify-content-between align-items-center p-3 rounded-4">
+                                            <div class="d-flex justify-content-center align-items-baseline gap-3">
+                                                <div
+                                                    class="icon d-flex justify-content-center align-items-center rounded-4">
+                                                    <i class="fa-solid fa-dumbbell"></i>
+                                                </div>
+                                                <p>Protein</p>
+                                            </div>
+                                            <span id="Protein">28g</span>
+                                        </div>
+                                    </div>
+                                    <div class="carbohydrates col-lg-6 p-2">
+                                        <div
+                                            class="inner d-flex justify-content-between align-items-center p-3 rounded-4">
+                                            <div class="d-flex justify-content-center align-items-baseline gap-3">
+                                                <div
+                                                    class="icon d-flex justify-content-center align-items-center rounded-4">
+                                                    <i class="fa-solid fa-wheat-awn"></i>
+                                                </div>
+                                                <p>Carbohydrates</p>
+                                            </div>
+                                            <span id="carbohydrates">62g</span>
+                                        </div>
+                                    </div>
+                                    <div class="fat col-lg-6 p-2">
+                                        <div
+                                            class="inner d-flex justify-content-between align-items-center p-3 rounded-4">
+                                            <div class="d-flex justify-content-center align-items-baseline gap-3">
+                                                <div
+                                                    class="icon d-flex justify-content-center align-items-center rounded-4">
+                                                    <i class="fa-solid fa-droplet"></i>
+                                                </div>
+                                                <p>Faty</p>
+                                            </div>
+                                            <span id="fat">520 kcal</span>
+                                        </div>
+                                    </div>
+                                    <div class="fiber col-lg-6 p-2">
+                                        <div
+                                            class="inner d-flex justify-content-between align-items-center p-3 rounded-4">
+                                            <div class="d-flex justify-content-center align-items-baseline gap-3">
+                                                <div
+                                                    class="icon d-flex justify-content-center align-items-center rounded-4">
+                                                    <i class="fa-solid fa-seedling"></i>
+                                                </div>
+                                                <p>Fiber</p>
+                                            </div>
+                                            <span id="fiber">520 kcal</span>
+                                        </div>
+                                    </div>
+                                    <div class="sodium col-lg-6 p-2">
+                                        <div
+                                            class="inner d-flex justify-content-between align-items-center p-3 rounded-4">
+                                            <div class="d-flex justify-content-center align-items-baseline gap-3">
+                                                <div
+                                                    class="icon d-flex justify-content-center align-items-center rounded-4">
+                                                    <i class="fa-solid fa-cube"></i>
+                                                </div>
+                                                <p>Sodium</p>
+                                            </div>
+                                            <span id="sodium">520 kcal</span>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div class="tab-pane fade overflow-y-scroll" id="chef" role="tabpanel"
+                                aria-labelledby="nav-disabled-tab" tabindex="0">
+                                <div class="d-flex align-items-center rounded-4">
+                                    <span><i class="fa-solid fa-circle-check"></i></span>
+                                    <p class="text-color" id="chef1">Use room temperature eggs for a smoother sauce
+                                        consistency</p>
+                                </div>
+                                <div class="d-flex align-items-center rounded-4">
+                                    <span><i class="fa-solid fa-circle-check"></i></span>
+                                    <p class="text-color" id="chef2">Use room temperature eggs for a smoother sauce
+                                        consistency</p>
+                                </div>
+                                <div class="d-flex align-items-center rounded-4">
+                                    <span><i class="fa-solid fa-circle-check"></i></span>
+                                    <p class="text-color" id="chef3">Use room temperature eggs for a smoother sauce
+                                        consistency</p>
+                                </div>
+                                <div class="d-flex align-items-center rounded-4">
+                                    <span><i class="fa-solid fa-circle-check"></i></span>
+                                    <p class="text-color" id="chef4">Use room temperature eggs for a smoother sauce
+                                        consistency</p>
+                                </div>
+                                <div class="d-flex align-items-center rounded-4">
+                                    <span><i class="fa-solid fa-circle-check"></i></span>
+                                    <p class="text-color" id="chef5">Use room temperature eggs for a smoother sauce
+                                        consistency</p>
+                                </div>
+                            </div>
+                        </div>
+                        <hr>
+                    </div>
+                    <div class="button">
+                        <button onclick="displayRecipes()" class="d-flex align-items-baseline gap-2">
+                            <i class="fa-solid fa-rotate"></i>
+                            <p>Try Another Recipe</p>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

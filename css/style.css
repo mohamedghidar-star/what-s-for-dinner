@@ -1,0 +1,388 @@
+* {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  padding: 0;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+:root {
+  --bg-color: #fffbeb;
+  --text-color: #4a5565;
+  --orange: #ff6900;
+  --pall-orange: #ffedd4;
+  --green: #008236;
+  --pall-green: #dbfce7;
+  --blue: #1447e6;
+  --pall-blue: #dbeafe;
+  --dark-red: #c86b72;
+  --red: #e7000b;
+  --pall-red: #fef2f2;
+}
+/* utilitiy classes */
+.text-color {
+  color: var(--text-color);
+  font-weight: 400;
+}
+.hint {
+  background-color: #dbeafe;
+  margin-right: 12px;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 600;
+}
+/* navbar */
+.navbar {
+  background-color: #fff;
+  padding: 14px 0;
+  box-shadow: 2px 2px 10px gainsboro;
+}
+.navbar h1 {
+  font-size: 18px;
+  font-weight: 700;
+}
+.navbar p {
+  font-size: 12px;
+}
+.navbar-brand {
+  background-color: #dbeafe;
+}
+.navbar .nav-left .icon {
+  background-color: var(--orange);
+  color: #fff;
+  font-size: 20px;
+  width: 60px;
+  height: 60px;
+  box-shadow: 2px 2px 10px gainsboro;
+}
+.navbar .btn-bars {
+  font-size: 26px;
+}
+.navbar .collapse i {
+  font-size: 20px;
+}
+.navbar a.image {
+  width: 50px;
+  height: 50px;
+}
+/* home */
+#home {
+  background-color: var(--bg-color);
+}
+#home .left {
+  height: 120vh;
+  padding: 0;
+}
+#home .image-holder {
+  height: 120vh;
+}
+#home .left img {
+  height: 100%;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  object-fit: cover;
+}
+#home .left p,
+#review {
+  font-size: 12px;
+}
+#home .left span {
+  font-size: 14px;
+  font-weight: 600;
+}
+#home .review,
+#home .recipe-dstails {
+  background-color: #fff;
+}
+#home .review {
+  width: fit-content;
+  padding: 10px 22px;
+  position: absolute;
+  top: 30px;
+  left: 30px;
+}
+#home .review i {
+  font-size: 14px;
+  color: #fdc700;
+  margin-right: 8px;
+}
+#home .recipe-dstails {
+  width: 90%;
+  position: absolute;
+  bottom: 30px;
+  left: 20px;
+}
+#home .recipe-dstails p {
+  margin: 0;
+}
+#home .recipe-dstails i {
+  font-size: 18px;
+}
+#home .recipe-dstails .prep-time i {
+  color: var(--orange);
+}
+#home .recipe-dstails .cook-time i {
+  color: var(--red);
+}
+#home .recipe-dstails .servings i {
+  color: var(--blue);
+}
+#home .right {
+  height: 120vh;
+  background-color: #fff;
+  border-bottom-right-radius: 20px;
+  border-bottom-left-radius: 20px;
+}
+#home .right::-webkit-scrollbar {
+  width: 6px;
+}
+#home .right::-webkit-scrollbar-thumb {
+  background: #ffdbd2 !important;
+  border-radius: 10px;
+}
+#home .right .hint.green {
+  background-color: var(--pall-green);
+  color: var(--green);
+}
+#home .right .hint.blue {
+  background-color: var(--pall-blue);
+  color: var(--blue);
+}
+#home .right h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 20px 0 12px;
+}
+#home .right .title i {
+  background-color: var(--pall-orange);
+  color: #f54900;
+  width: 40px;
+  height: 40px;
+}
+#home .nav button.active {
+  border-bottom: none;
+}
+#home .nav button {
+  color: var(--text-color);
+  padding: 10px 16px;
+  font-size: 12px;
+  font-weight: 600;
+}
+#home .nav button:hover {
+  border-bottom: 2px solid transparent;
+}
+#home .nav button:focus {
+  color: var(--orange);
+  border-bottom: 3px solid var(--orange);
+}
+#home .nav button i {
+  font-size: 14px;
+  margin-right: 8px;
+}
+#home #ingredients p {
+  color: var(--text-color);
+  font-weight: 400;
+  display: flex;
+  gap: 16px;
+}
+#home #ingredients div,
+#home #instructions div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+#home #ingredients {
+  background-color: var(--bg-color);
+  height: 400px;
+  scrollbar-width: 3px;
+  scrollbar-color: var(--blue) !important;
+}
+#home #ingredients::-webkit-scrollbar {
+  width: 6px;
+}
+#home #ingredients::-webkit-scrollbar-thumb {
+  background: #ffdbd2 !important;
+  border-radius: 10px;
+}
+#home #ingredients div p:nth-child(1) {
+  background-color: var(--orange);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+#home #instructions {
+  height: 400px;
+}
+#home #instructions::-webkit-scrollbar {
+  width: 6px;
+}
+#home #instructions::-webkit-scrollbar-thumb {
+  background: #ffdbd2 !important;
+  border-radius: 10px;
+}
+#home #instructions div p:nth-child(1) {
+  background-color: var(--orange);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 55px;
+  height: 55px;
+  border-radius: 20px;
+}
+#home #nutrition .inner {
+  background-color: #f9fafb;
+}
+#home #nutrition .icon {
+  width: 50px;
+  height: 50px;
+}
+#nutrition p {
+  font-size: 12px;
+  font-weight: 500;
+}
+#nutrition span {
+  color: #101828;
+  font-size: 16px;
+  font-weight: 700;
+}
+/*  Calories*/
+#nutrition .Calories .icon {
+  background-color: var(--pall-orange);
+  color: var(--red);
+}
+/* protein */
+#nutrition .Protein .icon {
+  background-color: var(--pall-blue);
+  color: var(--blue);
+}
+/* carbohydrates */
+#nutrition .carbohydrates .icon {
+  background-color: #fef9c2;
+  color: #d08700;
+}
+/* fat */
+#nutrition .fat .icon {
+  background-color: #ffe2e2;
+  color: var(--red);
+}
+/* fiber */
+#nutrition .fiber .icon {
+  background-color: var(--pall-green);
+  color: var(--green);
+}
+/* sodium */
+#nutrition .sodium .icon {
+  background-color: #fce7f3;
+  color: var(--dark-red);
+}
+#chef {
+  height: 400px;
+}
+#home #chef::-webkit-scrollbar {
+  width: 6px;
+}
+#home #chef::-webkit-scrollbar-thumb {
+  background: #ffdbd2 !important;
+  border-radius: 10px;
+}
+#chef i {
+  color: #e17100;
+  font-size: 22px;
+  margin-right: 10px;
+}
+#chef div {
+  background-color: #fffbeb;
+  padding: 16px;
+  border-left: 4px solid #ffba02;
+  margin-bottom: 14px;
+}
+#home .right .button button {
+  background-image: linear-gradient(to right, #ff6700, #fb2d36);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 14px 16px 2px;
+  border: none;
+  border-radius: 14px;
+}
+@media screen and (min-width: 768px) {
+  .navbar h1 {
+    font-size: 24px;
+  }
+  .navbar p {
+    font-size: 14px;
+  }
+  #home .review i {
+    font-size: 16px;
+  }
+  #home .left p,
+  #home span#review {
+    font-size: 14px;
+  }
+  #home .left span {
+    font-size: 16px;
+    font-weight: 700;
+  }
+  #home .recipe-dstails i {
+    font-size: 22px;
+  }
+  #home .right h2 {
+    font-size: 40px;
+  }
+  #home .right .title p {
+    font-size: 20px;
+  }
+  #home .right .title i {
+    width: 50px;
+    height: 50px;
+  }
+  #home .nav button {
+    font-size: 16px;
+  }
+  #home .nav button i {
+    font-size: 20px;
+  }
+  #home #instructions div p:nth-child(1) {
+    font-size: 20px;
+    font-weight: 700;
+  }
+  #nutrition p {
+    font-size: 16px;
+  }
+  #nutrition span {
+    font-size: 20px;
+  }
+  #home .right button {
+    font-size: 16px;
+    padding: 18px 22px 6px;
+  }
+}
+@media screen and (min-width: 992px) {
+  .navbar h1 {
+    font-size: 30px;
+  }
+  #home .left img {
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 0;
+  }
+  #home .right {
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 0;
+  }
+}
